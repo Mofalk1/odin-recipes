@@ -1,0 +1,1 @@
+This project will allow me to demonstrate fundamental skills in HTML.
